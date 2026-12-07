@@ -1,0 +1,694 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+</head>
+<body>
+<title>Visita 360° da casa</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Visita virtual 360° com 80 panorâmicas em 28 divisões: quartos, sala, cozinha, terraço e zonas comuns.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* Pannellum 2.5.6, https://github.com/mpetroff/pannellum */
+.pnlm-container{margin:0;padding:0;overflow:hidden;position:relative;cursor:default;width:100%;height:100%;font-family:Helvetica,"Nimbus Sans L","Liberation Sans",Arial,sans-serif;background:#f4f4f4 url('data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2267%22%20height%3D%22100%22%20viewBox%3D%220%200%2067%20100%22%3E%0A%3Cpath%20stroke%3D%22%23ccc%22%20fill%3D%22none%22%20d%3D%22M33.5%2C50%2C0%2C63%2C33.5%2C75%2C67%2C63%2C33.5%2C50m-33.5-50%2C67%2C25m-0.5%2C0%2C0%2C75m-66.5-75%2C67-25m-33.5%2C75%2C0%2C25m0-100%2C0%2C50%22%2F%3E%0A%3C%2Fsvg%3E%0A') repeat;-webkit-user-select:none;-khtml-user-select:none;-moz-user-select:none;-o-user-select:none;-ms-user-select:none;user-select:none;outline:0;line-height:1.4;contain:content}.pnlm-container *{box-sizing:content-box}.pnlm-ui{position:absolute;width:100%;height:100%;z-index:1}.pnlm-grab{cursor:grab;cursor:url('data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20height%3D%2226%22%20width%3D%2226%22%3E%0A%3Cpath%20stroke%3D%22%23000%22%20stroke-width%3D%221px%22%20fill%3D%22%23fff%22%20d%3D%22m15.3%2020.5s6.38-6.73%204.64-8.24-3.47%201.01-3.47%201.01%203.61-5.72%201.41-6.49c-2.2-0.769-3.33%204.36-3.33%204.36s0.873-5.76-1.06-5.76-1.58%205.39-1.58%205.39-0.574-4.59-2.18-4.12c-1.61%200.468-0.572%205.51-0.572%205.51s-1.58-4.89-2.93-3.79c-1.35%201.11%200.258%205.25%200.572%206.62%200.836%202.43%202.03%202.94%202.17%205.55%22%2F%3E%0A%3C%2Fsvg%3E%0A') 12 8,default}.pnlm-grabbing{cursor:grabbing;cursor:url('data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20height%3D%2226%22%20width%3D%2226%22%3E%0A%3Cpath%20stroke%3D%22%23000%22%20stroke-width%3D%221px%22%20fill%3D%22%23fff%22%20d%3D%22m15.3%2020.5s5.07-5.29%203.77-6.74c-1.31-1.45-2.53%200.14-2.53%200.14s2.74-3.29%200.535-4.06c-2.2-0.769-2.52%201.3-2.52%201.3s0.81-2.13-1.12-2.13-1.52%201.77-1.52%201.77-0.261-1.59-1.87-1.12c-1.61%200.468-0.874%202.17-0.874%202.17s-0.651-1.55-2-0.445c-1.35%201.11-0.68%202.25-0.365%203.62%200.836%202.43%202.03%202.94%202.17%205.55%22%2F%3E%0A%3C%2Fsvg%3E%0A') 12 8,default}.pnlm-sprite{background-image:url('data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2226%22%20height%3D%22208%22%3E%0A%3Ccircle%20fill-opacity%3D%22.78%22%20cy%3D%22117%22%20cx%3D%2213%22%20r%3D%2211%22%20fill%3D%22%23fff%22%2F%3E%0A%3Ccircle%20fill-opacity%3D%22.78%22%20cy%3D%22143%22%20cx%3D%2213%22%20r%3D%2211%22%20fill%3D%22%23fff%22%2F%3E%0A%3Ccircle%20cy%3D%22169%22%20cx%3D%2213%22%20r%3D%227%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222%22%2F%3E%0A%3Ccircle%20cy%3D%22195%22%20cx%3D%2213%22%20r%3D%227%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222%22%2F%3E%0A%3Ccircle%20cx%3D%2213%22%20cy%3D%22195%22%20r%3D%222.5%22%2F%3E%0A%3Cpath%20d%3D%22m5%2083v6h2v-4h4v-2zm10%200v2h4v4h2v-6zm-5%205v6h6v-6zm-5%205v6h6v-2h-4v-4zm14%200v4h-4v2h6v-6z%22%2F%3E%0A%3Cpath%20d%3D%22m13%20110a7%207%200%200%200%20-7%207%207%207%200%200%200%207%207%207%207%200%200%200%207%20-7%207%207%200%200%200%20-7%20-7zm-1%203h2v2h-2zm0%203h2v5h-2z%22%2F%3E%0A%3Cpath%20d%3D%22m5%2057v6h2v-4h4v-2zm10%200v2h4v4h2v-6zm-10%2010v6h6v-2h-4v-4zm14%200v4h-4v2h6v-6z%22%2F%3E%0A%3Cpath%20d%3D%22m17%2038v2h-8v-2z%22%2F%3E%0A%3Cpath%20d%3D%22m12%209v3h-3v2h3v3h2v-3h3v-2h-3v-3z%22%2F%3E%0A%3Cpath%20d%3D%22m13%20136-6.125%206.125h4.375v7.875h3.5v-7.875h4.375z%22%2F%3E%0A%3Cpath%20d%3D%22m10.428%20173.33v-5.77l5-2.89v5.77zm1-1.73%203-1.73-3.001-1.74z%22%2F%3E%0A%3C%2Fsvg%3E%0A')}.pnlm-container:-moz-full-screen{height:100%!important;width:100%!important;position:static!important}.pnlm-container:-webkit-full-screen{height:100%!important;width:100%!important;position:static!important}.pnlm-container:-ms-fullscreen{height:100%!important;width:100%!important;position:static!important}.pnlm-container:fullscreen{height:100%!important;width:100%!important;position:static!important}.pnlm-render-container{cursor:inherit;position:absolute;height:100%;width:100%}.pnlm-controls{margin-top:4px;background-color:#fff;border:1px solid #999;border-color:rgba(0,0,0,0.4);border-radius:3px;cursor:pointer;z-index:2;-webkit-transform:translateZ(9999px);transform:translateZ(9999px)}.pnlm-control:hover{background-color:#f8f8f8}.pnlm-controls-container{position:absolute;top:0;left:4px;z-index:1}.pnlm-zoom-controls{width:26px;height:52px}.pnlm-zoom-in{width:100%;height:50%;position:absolute;top:0;border-radius:3px 3px 0 0}.pnlm-zoom-out{width:100%;height:50%;position:absolute;bottom:0;background-position:0 -26px;border-top:1px solid #ddd;border-top-color:rgba(0,0,0,0.10);border-radius:0 0 3px 3px}.pnlm-fullscreen-toggle-button,.pnlm-orientation-button,.pnlm-hot-spot-debug-indicator{width:26px;height:26px}.pnlm-hot-spot-debug-indicator{position:absolute;top:50%;left:50%;width:26px;height:26px;margin:-13px 0 0 -13px;background-color:rgba(255,255,255,0.5);border-radius:13px;display:none}.pnlm-orientation-button-inactive{background-position:0 -156px}.pnlm-orientation-button-active{background-position:0 -182px}.pnlm-fullscreen-toggle-button-inactive{background-position:0 -52px}.pnlm-fullscreen-toggle-button-active{background-position:0 -78px}.pnlm-panorama-info{position:absolute;bottom:4px;background-color:rgba(0,0,0,0.7);border-radius:0 3px 3px 0;padding-right:10px;color:#fff;text-align:left;display:none;z-index:2;-webkit-transform:translateZ(9999px);transform:translateZ(9999px)}.pnlm-title-box{position:relative;font-size:20px;display:table;padding-left:5px;margin-bottom:3px}.pnlm-author-box{position:relative;font-size:12px;display:table;padding-left:5px}.pnlm-load-box{position:absolute;top:50%;left:50%;width:200px;height:150px;margin:-75px 0 0 -100px;background-color:rgba(0,0,0,0.7);border-radius:3px;text-align:center;font-size:20px;display:none;color:#fff}.pnlm-load-box p{margin:20px 0}.pnlm-lbox{position:absolute;top:50%;left:50%;width:20px;height:20px;margin:-10px 0 0 -10px;display:none}.pnlm-loading{animation-duration:1.5s;-webkit-animation-duration:1.5s;animation-name:pnlm-mv;-webkit-animation-name:pnlm-mv;animation-iteration-count:infinite;-webkit-animation-iteration-count:infinite;animation-timing-function:linear;-webkit-animation-timing-function:linear;height:10px;width:10px;background-color:#fff;position:relative}@keyframes pnlm-mv{from{left:0;top:0}25%{left:10px;top:0}50%{left:10px;top:10px}75%{left:0;top:10px}to{left:0;top:0}}@-webkit-keyframes pnlm-mv{from{left:0;top:0}25%{left:10px;top:0}50%{left:10px;top:10px}75%{left:0;top:10px}to{left:0;top:0}}.pnlm-load-button{position:absolute;top:50%;left:50%;width:200px;height:100px;margin:-50px 0 0 -100px;background-color:rgba(0,0,0,.7);border-radius:3px;text-align:center;font-size:20px;display:table;color:#fff;cursor:pointer}.pnlm-load-button:hover{background-color:rgba(0,0,0,.8)}.pnlm-load-button p{display:table-cell;vertical-align:middle}.pnlm-info-box{font-size:15px;position:absolute;top:50%;left:50%;width:200px;height:150px;margin:-75px 0 0 -100px;background-color:#000;border-radius:3px;display:table;text-align:center;color:#fff;table-layout:fixed}.pnlm-info-box a,.pnlm-author-box a{color:#fff;word-wrap:break-word;overflow-wrap:break-word}.pnlm-info-box p{display:table-cell;vertical-align:middle;padding:0 5px 0 5px}.pnlm-error-msg{display:none}.pnlm-about-msg{font-size:11px;line-height:11px;color:#fff;padding:5px 8px 5px 8px;background:rgba(0,0,0,0.7);border-radius:3px;position:absolute;top:50px;left:50px;display:none;opacity:0;-moz-transition:opacity .3s ease-in-out;-webkit-transition:opacity .3s ease-in-out;-o-transition:opacity .3s ease-in-out;-ms-transition:opacity .3s ease-in-out;transition:opacity .3s ease-in-out;z-index:1}.pnlm-about-msg a:link,.pnlm-about-msg a:visited{color:#fff}.pnlm-about-msg a:hover,.pnlm-about-msg a:active{color:#eee}.pnlm-hotspot-base{position:absolute;visibility:hidden;cursor:default;vertical-align:middle;top:0;z-index:1}.pnlm-hotspot{height:26px;width:26px;border-radius:13px}.pnlm-hotspot:hover{background-color:rgba(255,255,255,0.2)}.pnlm-hotspot.pnlm-info{background-position:0 -104px}.pnlm-hotspot.pnlm-scene{background-position:0 -130px}div.pnlm-tooltip span{visibility:hidden;position:absolute;border-radius:3px;background-color:rgba(0,0,0,0.7);color:#fff;text-align:center;max-width:200px;padding:5px 10px;margin-left:-220px;cursor:default}div.pnlm-tooltip:hover span{visibility:visible}div.pnlm-tooltip:hover span:after{content:'';position:absolute;width:0;height:0;border-width:10px;border-style:solid;border-color:rgba(0,0,0,0.7) transparent transparent transparent;bottom:-20px;left:-10px;margin:0 50%}.pnlm-compass{position:absolute;width:50px;height:50px;right:4px;bottom:4px;border-radius:25px;background-image:url('data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20height%3D%2250%22%20width%3D%2250%22%3E%0A%3Cpath%20d%3D%22m24.5078%206-3.2578%2018h7.5l-3.25781-18h-0.984376zm-3.2578%2020%203.2578%2018h0.9844l3.2578-18h-7.5zm1.19531%200.9941h5.10938l-2.5547%2014.1075-2.5547-14.1075z%22%2F%3E%0A%3C%2Fsvg%3E%0A');cursor:default;display:none}.pnlm-world{position:absolute;left:50%;top:50%}.pnlm-face{position:absolute;-webkit-transform-origin:0 0;transform-origin:0 0}.pnlm-dragfix,.pnlm-preview-img{position:absolute;height:100%;width:100%}.pnlm-preview-img{background-size:cover;background-position:center}.pnlm-lbar{width:150px;margin:0 auto;border:#fff 1px solid;height:6px}.pnlm-lbar-fill{background:#fff;height:100%;width:0}.pnlm-lmsg{font-size:12px}.pnlm-fade-img{position:absolute;top:0;left:0}.pnlm-pointer{cursor:pointer}
+</style>
+<style>
+/* Layout: panorâmica a ecrã inteiro; cartão de título em cima, doca de divisões em baixo (vidro fosco, estilo iOS). */
+:root {
+  --bg: #f5f5f7;
+  --fg: #1d1d1f;
+  --muted: #6e6e73;
+  --glass: rgba(255, 255, 255, 0.78);
+  --glass-strong: rgba(255, 255, 255, 0.92);
+  --line: rgba(0, 0, 0, 0.08);
+  --chip: rgba(0, 0, 0, 0.05);
+  --accent: #0a84ff;
+  --accent-ink: #ffffff;
+  --rose: #e8385a;
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.14), 0 1px 2px rgba(0, 0, 0, 0.06);
+  --font: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --r-lg: 22px;
+  --r-md: 14px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #000000; --fg: #f5f5f7; --muted: #a1a1a6;
+    --glass: rgba(28, 28, 30, 0.74); --glass-strong: rgba(44, 44, 46, 0.92);
+    --line: rgba(255, 255, 255, 0.10); --chip: rgba(255, 255, 255, 0.08);
+    --shadow: 0 10px 30px rgba(0, 0, 0, 0.5), 0 1px 2px rgba(0, 0, 0, 0.4);
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #000000; --fg: #f5f5f7; --muted: #a1a1a6;
+  --glass: rgba(28, 28, 30, 0.74); --glass-strong: rgba(44, 44, 46, 0.92);
+  --line: rgba(255, 255, 255, 0.10); --chip: rgba(255, 255, 255, 0.08);
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.5), 0 1px 2px rgba(0, 0, 0, 0.4);
+  color-scheme: dark;
+}
+
+html, body { height: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--fg);
+  font-family: var(--font); -webkit-font-smoothing: antialiased;
+  overflow: hidden; -webkit-tap-highlight-color: transparent;
+}
+#app { position: relative; height: 100%; width: 100%; overflow: hidden; }
+#pano { position: absolute; inset: 0; background: var(--bg); }
+#pano .pnlm-container, .pnlm-container { background: var(--bg); font-family: var(--font); }
+.pnlm-load-box, .pnlm-about-msg, .pnlm-panorama-info, .pnlm-ui .pnlm-orientation-button { display: none !important; }
+
+.glass {
+  background: var(--glass);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+  backdrop-filter: saturate(180%) blur(20px);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+}
+
+/* ---------- topo ---------- */
+.topbar {
+  position: absolute; z-index: 5; pointer-events: none;
+  top: calc(12px + env(safe-area-inset-top, 0px));
+  left: max(16px, env(safe-area-inset-left, 0px));
+  right: max(16px, env(safe-area-inset-right, 0px));
+  display: flex; align-items: flex-start; justify-content: space-between; gap: 12px;
+}
+.topbar > * { pointer-events: auto; }
+.title-card { border-radius: var(--r-lg); padding: 14px 18px 14px; min-width: 0; max-width: 420px; }
+.eyebrow {
+  margin: 0 0 4px; font-size: 11px; font-weight: 600; letter-spacing: 0.08em;
+  text-transform: uppercase; color: var(--accent);
+}
+#room-title {
+  margin: 0; font-size: clamp(20px, 2.6vw, 28px); line-height: 1.1; font-weight: 700;
+  letter-spacing: -0.02em; text-wrap: balance;
+}
+#room-sub { margin: 4px 0 0; font-size: 14px; color: var(--muted); line-height: 1.35; }
+.meta-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.pill {
+  display: inline-flex; align-items: center; gap: 6px;
+  font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 999px;
+  background: var(--chip); color: var(--fg); font-variant-numeric: tabular-nums;
+}
+.pill .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--rose); }
+
+/* ---------- pontos de vista da divisão ---------- */
+.views { margin-top: 12px; }
+.views[hidden] { display: none; }
+.views-label { margin: 0 0 6px; font-size: 12px; font-weight: 600; color: var(--muted); font-variant-numeric: tabular-nums; }
+.views-row { display: flex; flex-wrap: wrap; gap: 6px; }
+.vbtn {
+  min-width: 36px; height: 36px; padding: 0 10px; border-radius: 999px; border: 0;
+  background: var(--chip); color: var(--fg); font: inherit; font-size: 14px; font-weight: 600;
+  cursor: pointer; font-variant-numeric: tabular-nums; display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+}
+.vbtn svg { width: 15px; height: 15px; }
+.vbtn:hover { background: var(--line); }
+.vbtn[aria-current="true"] { background: var(--accent); color: var(--accent-ink); }
+.vbtn:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.thumb .n {
+  position: absolute; right: 6px; bottom: 6px; font-size: 11px; font-weight: 700;
+  background: rgba(0,0,0,.62); color: #fff; padding: 2px 7px; border-radius: 999px;
+  display: inline-flex; align-items: center; gap: 4px; font-variant-numeric: tabular-nums;
+}
+.thumb .n svg { width: 11px; height: 11px; }
+
+.tools { display: flex; gap: 8px; }
+.icon-btn {
+  width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center;
+  color: var(--fg); cursor: pointer; padding: 0; font: inherit;
+}
+.icon-btn svg { width: 20px; height: 20px; }
+.icon-btn[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); border-color: transparent; }
+.icon-btn:focus-visible, .seg button:focus-visible, .thumb:focus-visible, .step-btn:focus-visible, .collapse:focus-visible {
+  outline: 3px solid var(--accent); outline-offset: 2px;
+}
+
+/* ---------- dica ---------- */
+.hint {
+  position: absolute; z-index: 4; left: 50%; top: 32%; transform: translate(-50%, -50%);
+  border-radius: var(--r-md); padding: 12px 16px; font-size: 14px; line-height: 1.4;
+  display: flex; align-items: center; gap: 10px; max-width: min(360px, calc(100% - 32px));
+  transition: opacity .5s ease; pointer-events: none;
+}
+.hint svg { flex: none; width: 28px; height: 28px; color: var(--accent); }
+.hint.gone { opacity: 0; }
+
+/* ---------- carregamento ---------- */
+.loader {
+  position: absolute; z-index: 4; left: 50%; bottom: calc(50% - 18px);
+  width: 36px; height: 36px; margin-left: -18px; border-radius: 50%;
+  border: 3px solid rgba(255,255,255,.5); border-top-color: var(--accent);
+  animation: spin .8s linear infinite; opacity: 0; transition: opacity .2s;
+  pointer-events: none;
+}
+.loader.on { opacity: 1; }
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* ---------- doca ---------- */
+.dock {
+  position: absolute; z-index: 5;
+  left: 50%; transform: translateX(-50%);
+  bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+  width: min(980px, calc(100% - 2 * max(16px, env(safe-area-inset-left, 0px))));
+  border-radius: var(--r-lg); padding: 10px 10px 12px;
+}
+.dock-head { display: flex; align-items: center; gap: 8px; padding: 0 2px 10px; }
+.seg {
+  display: inline-flex; padding: 3px; border-radius: 10px; background: var(--chip); gap: 2px;
+  min-width: 0; overflow-x: auto; scrollbar-width: none;
+}
+.seg::-webkit-scrollbar { display: none; }
+.seg button {
+  border: 0; background: transparent; color: var(--fg); font: inherit; font-size: 13px; font-weight: 600;
+  padding: 6px 12px; border-radius: 8px; cursor: pointer; white-space: nowrap;
+}
+.seg button[aria-selected="true"] { background: var(--glass-strong); box-shadow: 0 1px 3px rgba(0,0,0,.15); }
+.seg .count { color: var(--muted); font-weight: 500; margin-left: 4px; font-variant-numeric: tabular-nums; }
+.spacer { flex: 1; }
+.stepper { display: flex; align-items: center; gap: 4px; }
+.step-btn, .collapse {
+  width: 34px; height: 34px; border-radius: 50%; border: 0; background: var(--chip); color: var(--fg);
+  display: grid; place-items: center; cursor: pointer; padding: 0;
+}
+.step-btn svg, .collapse svg { width: 16px; height: 16px; }
+.step-btn:disabled { opacity: .35; cursor: default; }
+#step { font-size: 12px; font-weight: 600; color: var(--muted); min-width: 44px; text-align: center; font-variant-numeric: tabular-nums; }
+.collapse svg { transition: transform .25s ease; }
+.dock.collapsed .collapse svg { transform: rotate(180deg); }
+.dock.collapsed .dock-head { padding-bottom: 0; }
+
+.strip {
+  display: flex; gap: 8px; overflow-x: auto; scroll-snap-type: x proximity;
+  scrollbar-width: thin; padding: 2px; scroll-padding: 8px;
+}
+.dock.collapsed .strip { display: none; }
+.thumb {
+  flex: none; width: 148px; scroll-snap-align: start; border: 0; padding: 0; background: transparent;
+  color: var(--fg); text-align: left; cursor: pointer; font: inherit;
+}
+.thumb .img {
+  position: relative; display: block; width: 100%; aspect-ratio: 16 / 10; border-radius: 12px; overflow: hidden;
+  background: var(--chip); outline: 2px solid transparent; outline-offset: 0; transition: outline-color .2s, transform .2s;
+}
+.thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.thumb:hover .img { transform: translateY(-1px); }
+.thumb[aria-current="true"] .img { outline: 3px solid var(--accent); outline-offset: -3px; }
+.thumb .here {
+  position: absolute; left: 6px; top: 6px; font-size: 10px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase;
+  background: var(--accent); color: var(--accent-ink); padding: 2px 6px; border-radius: 6px; display: none;
+}
+.thumb[aria-current="true"] .here { display: block; }
+.thumb .t { display: block; font-size: 13px; font-weight: 600; margin-top: 6px; line-height: 1.2; }
+.thumb .s { display: block; font-size: 12px; color: var(--muted); margin-top: 1px; line-height: 1.2; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+/* ---------- hotspots ---------- */
+.hs { width: 52px; height: 52px; cursor: pointer; }
+.hs .ring {
+  position: absolute; inset: 4px; border-radius: 50%;
+  background: rgba(255,255,255,.92); box-shadow: 0 4px 16px rgba(0,0,0,.35);
+  display: grid; place-items: center; transition: transform .2s ease;
+}
+.hs .ring::before {
+  content: ""; position: absolute; inset: -4px; border-radius: 50%;
+  border: 2px solid rgba(255,255,255,.85); animation: pulse 2.4s ease-out infinite;
+}
+.hs .core {
+  width: 30px; height: 30px; border-radius: 50%; background: var(--accent); color: #fff;
+  display: grid; place-items: center;
+}
+.hs .core svg { width: 16px; height: 16px; }
+.hs:hover .ring { transform: scale(1.08); }
+.hs .label {
+  position: absolute; top: 56px; left: 50%; transform: translateX(-50%);
+  white-space: nowrap; font-family: var(--font); font-size: 13px; font-weight: 600; color: #1d1d1f;
+  background: rgba(255,255,255,.92); padding: 5px 10px; border-radius: 999px;
+  box-shadow: 0 4px 14px rgba(0,0,0,.25); pointer-events: none;
+}
+@keyframes pulse { 0% { transform: scale(.9); opacity: .9; } 100% { transform: scale(1.45); opacity: 0; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .hs .ring::before, .loader { animation: none; }
+  .hint, .thumb .img, .collapse svg { transition: none; }
+}
+
+/* ---------- telemóvel ---------- */
+@media (max-width: 640px) {
+  .title-card { padding: 10px 14px; border-radius: 18px; }
+  #room-sub { font-size: 13px; }
+  .meta-row { margin-top: 8px; }
+  .icon-btn { width: 40px; height: 40px; }
+  .thumb { width: 116px; }
+  .thumb .t { font-size: 12px; }
+  .thumb .s { font-size: 11px; }
+  .dock-head { gap: 6px; }
+  .seg { flex: 1; }
+  .seg button { flex: 1; padding: 6px 4px; font-size: 12px; }
+  .seg .count, .spacer { display: none; }
+  #step { min-width: 40px; }
+  .hint { top: 56%; }
+  .views { margin-top: 8px; }
+  .vbtn { min-width: 34px; height: 34px; font-size: 13px; }
+  .hs .label { font-size: 12px; padding: 4px 9px; }
+}
+@media (max-height: 520px) and (orientation: landscape) {
+  .thumb { width: 104px; }
+  .meta-row, #room-sub { display: none; }
+}
+</style>
+
+<div id="app">
+  <div id="pano" aria-label="Panorâmica 360° da divisão atual" role="img"></div>
+  <div class="loader" id="loader" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="title-card glass">
+      <p class="eyebrow">Visita virtual 360°</p>
+      <h1 id="room-title">A carregar…</h1>
+      <p id="room-sub"></p>
+      <div class="meta-row">
+        <span class="pill"><span class="dot"></span><span id="room-floor"></span></span>
+      </div>
+      <div class="views" id="views" hidden>
+        <p class="views-label" id="views-label"></p>
+        <div class="views-row" id="views-row" role="group" aria-label="Pontos de vista desta divisão"></div>
+      </div>
+    </div>
+    <div class="tools">
+      <button class="icon-btn glass" id="btn-rotate" type="button" aria-pressed="false" title="Rodar automaticamente" aria-label="Rodar automaticamente">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-3-6.7"/><path d="M21 4v5h-5"/></svg>
+      </button>
+      <button class="icon-btn glass" id="btn-full" type="button" title="Ecrã inteiro" aria-label="Ecrã inteiro">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H5a2 2 0 0 0-2 2v3M16 3h3a2 2 0 0 1 2 2v3M8 21H5a2 2 0 0 1-2-2v-3M16 21h3a2 2 0 0 0 2-2v-3"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="hint glass" id="hint" role="status">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11V5.5a1.5 1.5 0 0 1 3 0V11"/><path d="M12 10.5V9a1.5 1.5 0 0 1 3 0v2"/><path d="M15 11a1.5 1.5 0 0 1 3 0v3a6 6 0 0 1-6 6h-1a6 6 0 0 1-5-2.7L3.6 14a1.5 1.5 0 0 1 2.4-1.8L9 15"/><path d="M4 6H1.5M2.5 4.5 1 6l1.5 1.5M20 6h2.5M21.5 4.5 23 6l-1.5 1.5"/></svg>
+    <span>Arraste para olhar à volta. Toque nos círculos azuis para passar de divisão, e nos números em cima para ver a divisão de outro ângulo.</span>
+  </div>
+
+  <nav class="dock glass" id="dock" aria-label="Divisões">
+    <div class="dock-head">
+      <div class="seg" role="tablist" id="floors" aria-label="Pisos"></div>
+      <span class="spacer"></span>
+      <div class="stepper">
+        <button class="step-btn" id="prev" type="button" aria-label="Divisão anterior do percurso">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+        </button>
+        <span id="step">1/80</span>
+        <button class="step-btn" id="next" type="button" aria-label="Divisão seguinte do percurso">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+        </button>
+      </div>
+      <button class="collapse" id="collapse" type="button" aria-expanded="true" aria-controls="strip" aria-label="Mostrar ou esconder divisões">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+      </button>
+    </div>
+    <div class="strip" id="strip"></div>
+  </nav>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pannellum/2.5.6/pannellum.js"></script>
+<script>
+(function () {
+  // Pisos, de baixo para cima.
+  var FLOORS = [
+    { id: "rc", name: "Rés-do-chão", short: "R/C" },
+    { id: "p1", name: "1.º andar", short: "1.º andar" },
+    { id: "p2", name: "2.º andar", short: "2.º andar" }
+  ];
+
+  // Divisões pela ordem do percurso. yaw = direção inicial da vista.
+  // Hotspots: [destino, yaw, pitch, legenda, tipo] — tipo: "go" | "up" | "down".
+  var ROOMS = [
+    { id: "entrada", floor: "rc", t: "Entrada", s: "Porta da rua e escada", yaw: 115,
+      hs: [["pat1", 125, 12, "Subir ao 1.º andar", "up"]] },
+    { id: "pat1", floor: "p1", t: "Patamar", s: "Chegada ao 1.º andar", yaw: 30,
+      hs: [["entrada", 75, -24, "Descer à entrada", "down"], ["q1", 125, -6, "Quarto 1", "go"], ["corr5", -170, -6, "Corredor", "go"]] },
+    { id: "q1", floor: "p1", t: "Quarto 1", s: "Casal, com casa de banho privativa", yaw: 50,
+      hs: [["q1wc", -150, -8, "Casa de banho", "go"]] },
+    { id: "q1wc", floor: "p1", t: "Casa de banho", s: "Quarto 1", yaw: 100,
+      hs: [["q1", 15, -10, "Quarto 1", "go"], ["pat1", -130, -8, "Patamar", "go"]] },
+    { id: "corr5", floor: "p1", t: "Corredor", s: "Quartos 1 e 5", yaw: -10,
+      hs: [["q5", -10, -8, "Quarto 5", "go"], ["corr1", -100, -6, "Corredor da receção", "go"], ["q1", 132, -8, "Quarto 1", "go"], ["pat1", 98, -12, "Escada para a entrada", "go"]] },
+    { id: "q5", floor: "p1", t: "Quarto 5", s: "Beliche, com casa de banho privativa", yaw: 0,
+      hs: [["q5wc", -70, -10, "Casa de banho", "go"], ["corr5", -118, -4, "Corredor", "go"]] },
+    { id: "q5wc", floor: "p1", t: "Casa de banho", s: "Quarto 5", yaw: -110,
+      hs: [["q5", 40, -8, "Quarto 5", "go"]] },
+    { id: "corr1", floor: "p1", t: "Corredor", s: "Quartos 2 e 5", yaw: 0,
+      hs: [["rec", -120, -8, "Receção", "go"], ["q2", 100, -8, "Quarto 2", "go"], ["corr5", 0, -8, "Quartos 1 e 5", "go"]] },
+    { id: "q2", floor: "p1", t: "Quarto 2", s: "Casal, com casa de banho privativa", yaw: -80,
+      hs: [["q2wc", 155, -8, "Casa de banho", "go"]] },
+    { id: "q2wc", floor: "p1", t: "Casa de banho", s: "Quarto 2", yaw: -20,
+      hs: [["q2", 120, -8, "Quarto 2", "go"], ["corr1", -160, -8, "Corredor", "go"]] },
+    { id: "rec", floor: "p1", t: "Receção", s: "Balcão de entrada do 1.º andar", yaw: 150,
+      hs: [["q3", 30, -8, "Quarto 3", "go"], ["q4", 56, -8, "Quarto 4", "go"], ["hall", 98, -6, "Átrio e escadas", "go"], ["jantar", 128, -2, "Sala de refeições", "go"], ["corr1", -95, -8, "Corredor", "go"]] },
+    { id: "q3", floor: "p1", t: "Quarto 3", s: "Casal, com casa de banho privativa", yaw: 0,
+      hs: [["q3wc", -110, -8, "Casa de banho", "go"]] },
+    { id: "q3wc", floor: "p1", t: "Casa de banho", s: "Quarto 3", yaw: -20,
+      hs: [["q3", 125, -8, "Quarto 3", "go"], ["hall", -128, -8, "Átrio", "go"]] },
+    { id: "q4", floor: "p1", t: "Quarto 4", s: "Casal, com casa de banho privativa", yaw: -10,
+      hs: [["q4wc", 78, -8, "Casa de banho", "go"]] },
+    { id: "q4wc", floor: "p1", t: "Casa de banho", s: "Quarto 4", yaw: 0,
+      hs: [["q4", -165, -8, "Quarto 4", "go"], ["hall", 130, -8, "Átrio", "go"]] },
+    { id: "hall", floor: "p1", t: "Átrio", s: "Escadas e acesso aos quartos 3 e 4", yaw: 10,
+      hs: [["rec", -100, -8, "Receção", "go"], ["q3", -27, -8, "Quarto 3", "go"], ["q4", 2, -8, "Quarto 4", "go"], ["esc", 60, 2, "Escadas", "up"], ["cozinha", 145, -8, "Cozinha", "go"], ["jantar", -170, -8, "Sala de refeições", "go"]] },
+    { id: "jantar", floor: "p1", t: "Sala de refeições", s: "Aberta para a cozinha", yaw: 10,
+      hs: [["cozinha", -20, -8, "Cozinha", "go"], ["hall", -100, -8, "Átrio e escadas", "go"]] },
+    { id: "cozinha", floor: "p1", t: "Cozinha", s: "Equipada, com ilha", yaw: 90,
+      hs: [["hall", -55, -8, "Átrio", "go"], ["jantar", -128, -8, "Sala de refeições", "go"]] },
+    { id: "esc", floor: "p1", t: "Escadas", s: "Ligação ao 2.º andar", yaw: -40,
+      hs: [["sala", -30, 16, "Subir ao 2.º andar", "up"], ["hall", -120, -8, "Átrio", "go"]] },
+    { id: "sala", floor: "p2", t: "Sala de estar", s: "Com saída para o terraço", yaw: 10,
+      hs: [["terr", 6, -6, "Terraço", "go"], ["q6", -160, -8, "Quarto 6", "go"], ["esc", -60, -18, "Descer ao 1.º andar", "down"], ["pat2", 150, -6, "Patamar", "go"]] },
+    { id: "terr", floor: "p2", t: "Terraço", s: "Coberto por pérgola", yaw: -60,
+      hs: [["sala", 105, -8, "Sala de estar", "go"]] },
+    { id: "q6", floor: "p2", t: "Quarto 6", s: "Suite com zona de estar", yaw: 0,
+      hs: [["q6wc", 56, -6, "Casa de banho", "go"], ["sala", 90, -6, "Sala de estar", "go"], ["q6b", 118, -16, "Zona de estar", "go"]] },
+    { id: "q6b", floor: "p2", t: "Quarto 6", s: "Zona de estar", yaw: -110,
+      hs: [["q6", -40, -10, "Cama", "go"], ["sala", 90, -8, "Sala de estar", "go"]] },
+    { id: "q6wc", floor: "p2", t: "Casa de banho", s: "Quarto 6", yaw: 60,
+      hs: [["q6", 40, -8, "Quarto 6", "go"]] },
+    { id: "pat2", floor: "p2", t: "Patamar", s: "Entre a sala e os quartos", yaw: 30,
+      hs: [["sala", 40, -8, "Sala de estar", "go"], ["corr2", 150, -5, "Corredor", "go"]] },
+    { id: "corr2", floor: "p2", t: "Corredor", s: "Quartos 8 e 9", yaw: 0,
+      hs: [["q9", 130, -8, "Quarto 9", "go"], ["pat2", 0, -6, "Patamar", "go"]] },
+    { id: "q9", floor: "p2", t: "Quarto 9", s: "Com casa de banho privativa", yaw: -150,
+      hs: [["q9wc", -75, -8, "Casa de banho", "go"], ["corr2", 140, -8, "Corredor", "go"]] },
+    { id: "q9wc", floor: "p2", t: "Casa de banho", s: "Quarto 9", yaw: 10,
+      hs: [["q9", 80, -8, "Quarto 9", "go"]] }
+  ];
+
+  // Ângulos extra de cada divisão (além do principal): [id, yaw inicial].
+  var EXTRA = {
+    entrada: [["entrada-2", 100]],
+    q1: [["q1-2", 124], ["q1-3", 162], ["q1-4", 25]],
+    corr5: [["corr5-2", 108]],
+    q5: [["q5-2", 8], ["q5-3", 72]],
+    corr1: [["corr1-2", 133], ["corr1-3", -125], ["corr1-4", -2]],
+    q2: [["q2-2", -4], ["q2-3", 2], ["q2-4", 27]],
+    rec: [["rec-2", -100]],
+    q3: [["q3-2", 138], ["q3-3", -5]],
+    q4: [["q4-2", -178], ["q4-3", -174], ["q4-4", 34]],
+    hall: [["hall-2", -150], ["hall-3", 168], ["hall-4", 154], ["hall-5", 170], ["hall-6", 170], ["hall-7", 167], ["hall-8", 168], ["hall-9", 124], ["hall-10", 121]],
+    jantar: [["jantar-2", -60], ["jantar-3", -83], ["jantar-4", 164]],
+    cozinha: [["cozinha-2", 9]],
+    esc: [["esc-2", -170]],
+    sala: [["sala-2", -55], ["sala-3", -66], ["sala-4", 15], ["sala-5", 31]],
+    terr: [["terr-2", -31], ["terr-3", -21], ["terr-4", -21]],
+    q6: [["q6-2", -115], ["q6-3", 130], ["q6-4", -4], ["q6-5", -4]],
+    pat2: [["pat2-2", -176], ["pat2-3", -176], ["pat2-4", -176]],
+    corr2: [["corr2-2", 175], ["corr2-3", -22]],
+    q9: [["q9-2", -104], ["q9-3", 69], ["q9-4", 122]]
+  };
+
+  // Cada divisão tem uma lista de vistas (a principal primeiro). O percurso passa por todas as 80.
+  var byId = {}, VIEW = {}, SEQ = [];
+  ROOMS.forEach(function (r, i) {
+    r.i = i; byId[r.id] = r;
+    r.views = [{ id: r.id, yaw: r.yaw }].concat((EXTRA[r.id] || []).map(function (v) { return { id: v[0], yaw: v[1] }; }));
+    r.views.forEach(function (v, k) { VIEW[v.id] = { room: r, k: k, seq: SEQ.length }; SEQ.push(v.id); });
+  });
+  var floorName = {};
+  FLOORS.forEach(function (f) { floorName[f.id] = f.name; });
+
+  var ICONS = {
+    go: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m6 14 6-6 6 6"/></svg>',
+    up: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg>',
+    down: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg>'
+  };
+
+  var ICON_CAM = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/></svg>';
+
+  function hotspotTooltip(div, a) {
+    div.innerHTML = '<span class="ring"><span class="core">' + ICONS[a.kind] + '</span></span><span class="label"></span>';
+    div.querySelector(".label").textContent = a.label;
+    div.setAttribute("title", a.label);
+  }
+
+  // Imagens: ficheiros em pano/ e thumbs/, ou embutidas (versão offline, window.TOUR_EMBED).
+  var EMBED = window.TOUR_EMBED || null;
+  var blobCache = {};
+  function panoUrl(id) {
+    if (!EMBED) return "pano/" + id + ".jpg";
+    if (!blobCache[id]) {
+      var bin = atob(EMBED.pano[id]), n = bin.length, buf = new Uint8Array(n);
+      for (var k = 0; k < n; k++) buf[k] = bin.charCodeAt(k);
+      blobCache[id] = URL.createObjectURL(new Blob([buf], { type: "image/jpeg" }));
+    }
+    return blobCache[id];
+  }
+  function thumbUrl(id) {
+    return EMBED ? "data:image/jpeg;base64," + EMBED.thumb[id] : "thumbs/" + id + ".jpg";
+  }
+
+  // Configuração do Pannellum
+  var portrait = window.innerHeight > window.innerWidth;
+  var scenes = {};
+  ROOMS.forEach(function (r) {
+    r.views.slice(1).forEach(function (v) {
+      scenes[v.id] = { title: r.t, type: "equirectangular", panorama: panoUrl(v.id), yaw: v.yaw, pitch: 0, hotSpots: [] };
+    });
+    scenes[r.id] = {
+      title: r.t,
+      type: "equirectangular",
+      panorama: panoUrl(r.id),
+      yaw: r.yaw, pitch: 0,
+      hotSpots: r.hs.map(function (h) {
+        return {
+          type: "scene", sceneId: h[0], yaw: h[1], pitch: h[2],
+          cssClass: "hs", createTooltipFunc: hotspotTooltip,
+          createTooltipArgs: { label: h[3], kind: h[4] || "go" }
+        };
+      })
+    };
+  });
+
+  function hashScene() {
+    var h = (location.hash || "").replace("#", "");
+    return VIEW[h] ? h : null;
+  }
+  var first = hashScene() || "entrada";
+
+  // Aberto com duplo clique (file://): o browser bloqueia as imagens 360°. Explica em vez de falhar.
+  if (location.protocol === "file:" && !EMBED) {
+    document.getElementById("room-title").textContent = "Abra esta visita a partir do site";
+    document.getElementById("room-sub").textContent =
+      "Os browsers não deixam abrir panorâmicas 360° com duplo clique no computador. " +
+      "Depois de carregar esta pasta para o site, a visita funciona normalmente.";
+    document.getElementById("room-floor").textContent = "Instruções no LEIA-ME.txt";
+    ["hint", "dock", "loader"].forEach(function (id) { document.getElementById(id).hidden = true; });
+    document.querySelector(".tools").hidden = true;
+    var bg = document.getElementById("pano");
+    bg.style.background = "center / cover no-repeat url('thumbs/" + first + ".jpg')";
+    bg.style.filter = "blur(6px) brightness(.9)";
+    return;
+  }
+
+  var viewer = pannellum.viewer("pano", {
+    "default": {
+      firstScene: first,
+      sceneFadeDuration: 700,
+      autoLoad: true,
+      showControls: false,
+      showZoomCtrl: false,
+      showFullscreenCtrl: false,
+      compass: false,
+      hfov: portrait ? 70 : 100,
+      minHfov: 40,
+      maxHfov: portrait ? 90 : 115,
+      minPitch: -76,
+      maxPitch: 90,
+      autoRotateInactivityDelay: 4000,
+      friction: 0.12,
+      strings: { loadingLabel: "A carregar…" }
+    },
+    scenes: scenes
+  });
+
+  window.tourViewer = viewer;
+
+  // ---------- UI ----------
+  var $ = function (id) { return document.getElementById(id); };
+  var titleEl = $("room-title"), subEl = $("room-sub"), floorEl = $("room-floor");
+  var stepEl = $("step"), prevBtn = $("prev"), nextBtn = $("next");
+  var strip = $("strip"), floorsEl = $("floors"), loader = $("loader");
+  var currentFloor = null;
+
+  FLOORS.forEach(function (f) {
+    var n = ROOMS.filter(function (r) { return r.floor === f.id; }).length;
+    var b = document.createElement("button");
+    b.type = "button"; b.setAttribute("role", "tab"); b.id = "tab-" + f.id;
+    b.dataset.floor = f.id;
+    b.innerHTML = f.short + '<span class="count">' + n + "</span>";
+    b.addEventListener("click", function () { showFloor(f.id, true); });
+    floorsEl.appendChild(b);
+  });
+
+  function showFloor(fid, scrollStart) {
+    currentFloor = fid;
+    Array.prototype.forEach.call(floorsEl.children, function (b) {
+      b.setAttribute("aria-selected", b.dataset.floor === fid ? "true" : "false");
+    });
+    strip.innerHTML = "";
+    ROOMS.filter(function (r) { return r.floor === fid; }).forEach(function (r) {
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "thumb"; b.dataset.id = r.id;
+      var nv = r.views.length;
+      b.innerHTML = '<span class="img"><img alt="" loading="lazy" src="' + thumbUrl(r.id) + '"><span class="here">Aqui</span>' +
+        (nv > 1 ? '<span class="n" title="' + nv + ' pontos de vista">' + ICON_CAM + nv + '</span>' : '') +
+        '</span><span class="t"></span><span class="s"></span>';
+      b.querySelector(".t").textContent = r.t;
+      b.querySelector(".s").textContent = r.s;
+      b.addEventListener("click", function () { go(r.id); });
+      strip.appendChild(b);
+    });
+    markCurrent();
+    if (scrollStart) strip.scrollLeft = 0;
+  }
+
+  function markCurrent() {
+    var cur = VIEW[viewer.getScene()].room.id;
+    Array.prototype.forEach.call(strip.children, function (b) {
+      var on = b.dataset.id === cur;
+      b.setAttribute("aria-current", on ? "true" : "false");
+      if (on) {
+        var l = b.offsetLeft - strip.offsetLeft, w = b.offsetWidth;
+        if (l < strip.scrollLeft || l + w > strip.scrollLeft + strip.clientWidth) {
+          strip.scrollTo({ left: Math.max(0, l - 8), behavior: "smooth" });
+        }
+      }
+    });
+  }
+
+  function go(id) {
+    if (!VIEW[id] || id === viewer.getScene()) return;
+    viewer.loadScene(id);
+  }
+
+  var viewsEl = $("views"), viewsLabel = $("views-label"), viewsRow = $("views-row"), viewsRoom = null;
+  function renderViews(r, k) {
+    var n = r.views.length;
+    viewsEl.hidden = n < 2;
+    if (n < 2) { viewsRoom = r.id; return; }
+    viewsLabel.textContent = "Ponto de vista " + (k + 1) + " de " + n;
+    if (viewsRoom !== r.id) {
+      viewsRoom = r.id;
+      viewsRow.innerHTML = "";
+      r.views.forEach(function (v, j) {
+        var b = document.createElement("button");
+        b.type = "button"; b.className = "vbtn"; b.dataset.id = v.id;
+        b.innerHTML = j === 0 ? ICON_CAM + "1" : String(j + 1);
+        b.setAttribute("aria-label", "Ponto de vista " + (j + 1) + (j === 0 ? " (principal, com ligações às outras divisões)" : ""));
+        b.title = j === 0 ? "Ponto principal: tem os círculos para passar de divisão" : "Ponto de vista " + (j + 1);
+        b.addEventListener("click", function () { go(v.id); });
+        viewsRow.appendChild(b);
+      });
+    }
+    Array.prototype.forEach.call(viewsRow.children, function (b, j) {
+      b.setAttribute("aria-current", j === k ? "true" : "false");
+    });
+  }
+
+  function update(id) {
+    var V = VIEW[id], r = V.room;
+    titleEl.textContent = r.t;
+    subEl.textContent = r.s;
+    floorEl.textContent = floorName[r.floor];
+    stepEl.textContent = (V.seq + 1) + "/" + SEQ.length;
+    prevBtn.disabled = V.seq === 0;
+    nextBtn.disabled = V.seq === SEQ.length - 1;
+    renderViews(r, V.k);
+    document.title = r.t + (r.s && r.t === "Casa de banho" ? " · " + r.s : "") + " — Visita 360°";
+    if (currentFloor !== r.floor) showFloor(r.floor, false); else markCurrent();
+    if (hashScene() !== id) {
+      try { history.replaceState(null, "", "#" + id); } catch (e) { location.hash = id; }
+    }
+  }
+
+  // Pré-carrega as divisões ligadas para as transições serem rápidas.
+  var warmed = {};
+  function warm(id) {
+    if (!id || warmed[id]) return;
+    warmed[id] = true;
+    var img = new Image(); img.src = panoUrl(id);
+  }
+  function prefetch(id) {
+    var V = VIEW[id], r = V.room;
+    if (V.k === 0) r.hs.forEach(function (h) { warm(h[0]); });
+    r.views.forEach(function (v) { warm(v.id); });
+    warm(SEQ[V.seq + 1]);
+  }
+
+  viewer.on("scenechange", function (id) { loader.classList.add("on"); update(id); });
+  viewer.on("load", function () {
+    loader.classList.remove("on");
+    prefetch(viewer.getScene());
+    if (rotating) viewer.startAutoRotate(-3);
+  });
+  viewer.on("error", function () {
+    loader.classList.remove("on");
+    titleEl.textContent = "Não foi possível abrir esta panorâmica";
+    subEl.textContent = "Recarregue a página. Se continuar, experimente outro browser.";
+  });
+
+  prevBtn.addEventListener("click", function () { var q = VIEW[viewer.getScene()].seq; if (q > 0) go(SEQ[q - 1]); });
+  nextBtn.addEventListener("click", function () { var q = VIEW[viewer.getScene()].seq; if (q < SEQ.length - 1) go(SEQ[q + 1]); });
+  window.addEventListener("hashchange", function () { var h = hashScene(); if (h) go(h); });
+  document.addEventListener("keydown", function (e) {
+    if (e.target && /INPUT|TEXTAREA/.test(e.target.tagName)) return;
+    if (e.key === "PageDown" || e.key === "n") nextBtn.click();
+    if (e.key === "PageUp" || e.key === "p") prevBtn.click();
+    if (/^[1-9]$/.test(e.key)) { var vs = VIEW[viewer.getScene()].room.views, v = vs[+e.key - 1]; if (v) go(v.id); }
+  });
+
+  var dock = $("dock"), collapseBtn = $("collapse");
+  collapseBtn.addEventListener("click", function () {
+    var c = dock.classList.toggle("collapsed");
+    collapseBtn.setAttribute("aria-expanded", c ? "false" : "true");
+    try { localStorage.setItem("tour-dock", c ? "0" : "1"); } catch (e) {}
+  });
+  try { if (localStorage.getItem("tour-dock") === "0") collapseBtn.click(); } catch (e) {}
+
+  var rotating = false, rotBtn = $("btn-rotate");
+  rotBtn.addEventListener("click", function () {
+    rotating = !rotating;
+    rotBtn.setAttribute("aria-pressed", rotating ? "true" : "false");
+    if (rotating) viewer.startAutoRotate(-3); else viewer.stopAutoRotate();
+  });
+
+  var fullBtn = $("btn-full");
+  var app = $("app");
+  if (!(app.requestFullscreen || app.webkitRequestFullscreen)) fullBtn.hidden = true;
+  fullBtn.addEventListener("click", function () {
+    try {
+      if (document.fullscreenElement || document.webkitFullscreenElement) {
+        (document.exitFullscreen || document.webkitExitFullscreen).call(document);
+      } else {
+        var p = (app.requestFullscreen || app.webkitRequestFullscreen).call(app);
+        if (p && p.catch) p.catch(function () { fullBtn.hidden = true; });
+      }
+    } catch (e) { fullBtn.hidden = true; }
+  });
+
+  // A dica desaparece à primeira interação.
+  var hint = $("hint");
+  function hideHint() { hint.classList.add("gone"); }
+  ["mousedown", "touchstart", "pointerdown", "wheel", "keydown"].forEach(function (ev) {
+    window.addEventListener(ev, hideHint, { once: true, passive: true });
+  });
+  setTimeout(hideHint, 6000);
+
+  update(first);
+  loader.classList.add("on");
+})();
+</script>
+
+</body>
+</html>
